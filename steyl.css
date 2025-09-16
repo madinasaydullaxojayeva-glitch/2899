@@ -1,0 +1,48 @@
+body{
+    background-color: rgb(38, 38, 117);
+}
+.mohirtentak{
+      color: white;
+      text-align: center;
+}
+
+img{
+    width:500px;
+    height:280px;
+    border-radius: 12px;
+}
+
+   table{
+        border: 1px solid #fff;
+        color: white;
+        background-color: collapse;
+        width: 70% ;
+        text-align: center;
+   }
+
+    th,td{
+        border: 1px solid #fff;
+    }
+    .rowl{
+         background-color: tomato;
+    }
+      
+     .sss{
+          color: white;
+          text-align: center;
+     }
+
+    .box{
+       width: 277px;
+       background-color: rgb(46, 46, 118); 
+       text-align: center;
+       color: rgb(225, 255, 0);
+       color: white;
+       border-radius: 20px;
+    }
+
+    .oi_img{
+        border-radius: 20px;
+        width:277px ;
+        height: 150px;
+    }
